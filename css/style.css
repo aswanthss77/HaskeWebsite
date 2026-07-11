@@ -114,6 +114,411 @@ body {
     background: var(--ink);
 }
 
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(340px, .92fr);
+    align-items: center;
+    gap: clamp(42px, 8vw, 120px);
+    max-width: 1280px;
+    min-height: calc(100vh - 98px);
+    margin: 0 auto;
+    padding: clamp(44px, 7vw, 96px) clamp(20px, 5vw, 72px);
+}
+
+.eyebrow {
+    margin: 0 0 22px;
+    color: #6a7b0a;
+    font-size: .74rem;
+    font-weight: 800;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    max-width: 760px;
+    margin: 0;
+    font-family: Georgia, 'Noto Serif Malayalam', serif;
+    font-size: clamp(2.45rem, 5vw, 5.4rem);
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -.055em;
+}
+
+.hero h1 em {
+    position: relative;
+    color: #5e7e00;
+    font-style: normal;
+}
+
+.hero h1 em::after {
+    position: absolute;
+    right: 0;
+    bottom: -.04em;
+    left: 0;
+    height: .17em;
+    background: var(--accent);
+    content: "";
+    opacity: .75;
+    transform: rotate(-1deg);
+    z-index: -1;
+}
+
+.hero h1 span {
+    font-size: .63em;
+    vertical-align: .1em;
+}
+
+.hero-description {
+    max-width: 500px;
+    margin: 28px 0 0;
+    color: #53605a;
+    font-size: 1.05rem;
+    line-height: 1.65;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 24px;
+    margin-top: 34px;
+}
+
+.primary-button,
+.text-button {
+    font-size: .9rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.primary-button {
+    display: inline-flex;
+    gap: 10px;
+    padding: 15px 21px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: var(--ink);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.primary-button:hover,
+.primary-button:focus-visible {
+    box-shadow: 4px 5px 0 var(--ink);
+    transform: translate(-2px, -2px);
+}
+
+.text-button {
+    color: var(--ink);
+    border-bottom: 1px solid currentColor;
+    padding-bottom: 3px;
+}
+
+.hero-art {
+    position: relative;
+    min-height: 500px;
+    overflow: hidden;
+    border-radius: 48% 52% 45% 55% / 45% 43% 57% 55%;
+    background: #c5d95b;
+    isolation: isolate;
+}
+
+.sun {
+    position: absolute;
+    top: 13%;
+    right: 16%;
+    width: 155px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: #ffad72;
+}
+
+.ground {
+    position: absolute;
+    right: -10%;
+    bottom: -19%;
+    left: -10%;
+    height: 53%;
+    border-radius: 50% 50% 0 0;
+    background: #5e7e00;
+    transform: rotate(-7deg);
+}
+
+.hero-card {
+    position: absolute;
+    z-index: 1;
+    display: grid;
+    place-items: center;
+    width: 180px;
+    aspect-ratio: 1;
+    border: 3px solid var(--ink);
+    border-radius: 50%;
+    background: #f8f7f2;
+    box-shadow: 8px 9px 0 rgb(23 33 29 / 18%);
+    font-family: Georgia, serif;
+    font-size: 1.55rem;
+    font-style: italic;
+    transform: rotate(-11deg);
+}
+
+.card-one {
+    top: 28%;
+    left: 12%;
+}
+
+.card-two {
+    right: 10%;
+    bottom: 18%;
+    background: var(--accent);
+    transform: rotate(9deg);
+}
+
+.art-message {
+    position: absolute;
+    z-index: 2;
+    right: 29%;
+    bottom: 9%;
+    margin: 0;
+    color: white;
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    transform: rotate(-7deg);
+}
+
+.about-page {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 38px clamp(20px, 5vw, 72px) 90px;
+}
+
+.about-intro {
+    max-width: 930px;
+    padding: clamp(40px, 7vw, 90px) 0 clamp(62px, 9vw, 120px);
+}
+
+.about-intro h1,
+.section-heading h2,
+.belief h2,
+.camp h2,
+.about-closing h2 {
+    margin: 0;
+    font-family: Georgia, 'Noto Serif Malayalam', serif;
+    font-weight: 500;
+    letter-spacing: -.045em;
+}
+
+.about-intro h1 {
+    max-width: 850px;
+    font-size: clamp(3rem, 7vw, 6.7rem);
+    line-height: .98;
+}
+
+.about-intro h1 em {
+    color: #5e7e00;
+    font-style: normal;
+}
+
+.about-lead {
+    max-width: 650px;
+    margin: 34px 0 0;
+    color: #53605a;
+    font-size: clamp(1.08rem, 1.7vw, 1.32rem);
+    line-height: 1.65;
+}
+
+.about-story {
+    display: grid;
+    grid-template-columns: minmax(220px, .52fr) minmax(0, 1fr);
+    gap: clamp(35px, 8vw, 125px);
+    align-items: start;
+    padding: clamp(45px, 7vw, 86px) 0;
+    border-top: 1px solid #d9dbd0;
+}
+
+.story-note {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    color: #5e7e00;
+}
+
+.story-note span {
+    font-family: Georgia, serif;
+    font-size: 5.1rem;
+    font-style: italic;
+    line-height: 1;
+}
+
+.story-note small {
+    color: var(--ink);
+    font-size: .73rem;
+    font-weight: 800;
+    letter-spacing: .1em;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+.story-copy {
+    font-family: Georgia, 'Noto Serif Malayalam', serif;
+    font-size: clamp(1.35rem, 2.4vw, 2.1rem);
+    line-height: 1.36;
+    letter-spacing: -.025em;
+}
+
+.story-copy p {
+    margin: 0 0 27px;
+}
+
+.story-copy p + p {
+    color: #68746e;
+}
+
+.initiatives {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px clamp(45px, 8vw, 130px);
+    padding: clamp(65px, 9vw, 120px) 0;
+}
+
+.section-heading h2,
+.belief h2,
+.camp h2,
+.about-closing h2 {
+    font-size: clamp(2.2rem, 4vw, 4.5rem);
+    line-height: 1.04;
+}
+
+.initiative-intro {
+    max-width: 480px;
+    margin: 39px 0 0;
+    color: #53605a;
+    font-size: 1.05rem;
+    line-height: 1.65;
+}
+
+.initiative-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 30px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.initiative-list li {
+    padding: 17px 0;
+    border-bottom: 1px solid #cdd1c5;
+    font-size: 1.02rem;
+    font-weight: 700;
+}
+
+.initiative-list li::before {
+    color: #6b9500;
+    content: '✦';
+    margin-right: 10px;
+}
+
+.belief {
+    display: grid;
+    grid-template-columns: 80px minmax(0, 750px);
+    gap: clamp(20px, 4vw, 52px);
+    align-items: start;
+    padding: clamp(55px, 8vw, 105px) clamp(25px, 7vw, 100px);
+    border-radius: 28px;
+    background: var(--ink);
+    color: #f8f7f2;
+}
+
+.belief .eyebrow {
+    color: var(--accent);
+}
+
+.belief-mark {
+    margin: -20px 0 0;
+    color: var(--accent);
+    font-family: Georgia, serif;
+    font-size: 8rem;
+    line-height: 1;
+}
+
+.belief h2 {
+    max-width: 720px;
+}
+
+.belief h2 + p {
+    max-width: 590px;
+    margin: 27px 0 0;
+    color: #d4dbd5;
+    font-size: 1.02rem;
+    line-height: 1.65;
+}
+
+.camp {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(260px, .9fr);
+    gap: clamp(40px, 9vw, 150px);
+    align-items: end;
+    padding: clamp(75px, 11vw, 150px) 0;
+}
+
+.camp h2 {
+    margin-top: 13px;
+    color: #5e7e00;
+}
+
+.camp-copy > p:last-child {
+    max-width: 590px;
+    margin: 25px 0 0;
+    color: #53605a;
+    font-size: 1.05rem;
+    line-height: 1.65;
+}
+
+.camp-details {
+    display: grid;
+    gap: 16px;
+}
+
+.camp-details div {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 18px 0;
+    border-top: 1px solid #cdd1c5;
+}
+
+.camp-details strong {
+    min-width: 54px;
+    color: #5e7e00;
+    font-family: Georgia, serif;
+    font-size: 3.8rem;
+    font-weight: 400;
+    line-height: .8;
+}
+
+.camp-details span {
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: .1em;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+.about-closing {
+    max-width: 900px;
+    padding: clamp(55px, 8vw, 110px) 0 0;
+    border-top: 1px solid #d9dbd0;
+}
+
+.about-closing p {
+    max-width: 580px;
+    margin: 25px 0 0;
+    color: #53605a;
+    font-size: 1.05rem;
+    line-height: 1.65;
+}
+
 .sr-only {
     position: absolute;
     width: 1px;
@@ -165,5 +570,54 @@ body {
     .nav-links a {
         display: block;
         padding: 13px 0;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        padding-top: 45px;
+    }
+
+    .hero-art {
+        min-height: 350px;
+        border-radius: 45% 55% 42% 58% / 42% 45% 55% 58%;
+    }
+
+    .hero-card {
+        width: 130px;
+        font-size: 1.16rem;
+    }
+
+    .sun {
+        width: 112px;
+    }
+
+    .about-page {
+        padding-top: 15px;
+    }
+
+    .about-story,
+    .initiatives,
+    .camp {
+        grid-template-columns: 1fr;
+    }
+
+    .belief {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .belief-mark {
+        display: none;
+    }
+
+    .initiative-list {
+        margin-top: 12px;
+    }
+}
+
+@media (max-width: 440px) {
+    .initiative-list {
+        grid-template-columns: 1fr;
     }
 }
