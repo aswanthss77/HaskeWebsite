@@ -1,0 +1,14 @@
+# VS Code (optional if you don't want workspace settings tracked)
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
