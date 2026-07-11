@@ -519,6 +519,101 @@ body {
     line-height: 1.65;
 }
 
+.contact-page {
+    max-width: 1280px;
+    min-height: calc(100vh - 98px);
+    margin: 0 auto;
+    padding: clamp(60px, 9vw, 120px) clamp(20px, 5vw, 72px) 90px;
+}
+
+.contact-intro {
+    max-width: 840px;
+}
+
+.contact-intro h1 {
+    margin: 0;
+    font-family: Georgia, 'Noto Serif Malayalam', serif;
+    font-size: clamp(3rem, 6.5vw, 6.3rem);
+    font-weight: 500;
+    letter-spacing: -.055em;
+    line-height: .99;
+}
+
+.contact-intro h1 em {
+    color: #5e7e00;
+    font-style: normal;
+}
+
+.contact-intro > p:last-child {
+    max-width: 570px;
+    margin: 30px 0 0;
+    color: #53605a;
+    font-size: 1.07rem;
+    line-height: 1.65;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.15fr;
+    gap: 28px;
+    margin-top: clamp(65px, 10vw, 135px);
+}
+
+.contact-block {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    min-height: 215px;
+    padding: 29px;
+    border-radius: 20px;
+    background: #eceee3;
+}
+
+.contact-block:nth-child(2) {
+    background: var(--accent);
+}
+
+.social-block {
+    background: var(--ink);
+}
+
+.contact-label {
+    margin: 0 0 12px;
+    color: #65716a;
+    font-size: .71rem;
+    font-weight: 800;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.social-block .contact-label {
+    color: var(--accent);
+}
+
+.contact-block a {
+    color: var(--ink);
+    font-size: clamp(1rem, 1.7vw, 1.22rem);
+    font-weight: 700;
+    letter-spacing: -.02em;
+    text-decoration: none;
+}
+
+.social-block a {
+    color: white;
+}
+
+.contact-block a:hover,
+.contact-block a:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.social-block a span {
+    margin-left: 3px;
+    color: var(--accent);
+}
+
 .sr-only {
     position: absolute;
     width: 1px;
@@ -598,7 +693,8 @@ body {
 
     .about-story,
     .initiatives,
-    .camp {
+    .camp,
+    .contact-grid {
         grid-template-columns: 1fr;
     }
 
