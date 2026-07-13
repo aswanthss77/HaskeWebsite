@@ -746,7 +746,7 @@ body {
 
 .initiative-cards {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 16px;
     margin-top: 55px;
 }
@@ -770,6 +770,7 @@ body {
 .camp-card { background: #ffbf94; }
 .books-card { background: #bfcde4; }
 .umineeru-card { background: #d5c4e8; }
+.nadaka-card { background: #f2cf67; }
 
 .initiative-card span {
     font-size: .72rem;
