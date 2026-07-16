@@ -115,11 +115,6 @@ body {
 }
 
 .hero {
-    display: grid;
-    /* Changed from 1.08fr .92fr to 1.2fr .8fr */
-    grid-template-columns: minmax(0, 1.2fr) minmax(340px, 0.8fr);
-    align-items: center;
-    gap: clamp(32px, 5vw, 80px); /* Slightly reduced gap to save horizontal space */
     max-width: 1280px;
     min-height: calc(100vh - 98px);
     margin: 0 auto;
@@ -127,8 +122,7 @@ body {
 }
 
 .hero-copy {
-    min-width: 0;
-    padding-right: clamp(20px, 6vw, 80px); /* This creates the buffer zone */
+    max-width: 960px;
 }
 
 .eyebrow {
@@ -141,7 +135,7 @@ body {
 }
 
 .hero h1 {
-    max-width: 100%; /* This is the key: it forces the text to wrap before it hits the art */
+    max-width: 100%;
     margin: 0;
     font-family: Georgia, 'Noto Serif Malayalam', serif;
     font-size: clamp(2.45rem, 5vw, 5.4rem);
@@ -217,79 +211,6 @@ body {
     color: var(--ink);
     border-bottom: 1px solid currentColor;
     padding-bottom: 3px;
-}
-
-.hero-art {
-    position: relative;
-    min-height: 500px;
-    overflow: hidden;
-    border-radius: 48% 52% 45% 55% / 45% 43% 57% 55%;
-    background: #c5d95b;
-    isolation: isolate;
-}
-
-.sun {
-    position: absolute;
-    top: 13%;
-    right: 16%;
-    width: 155px;
-    aspect-ratio: 1;
-    border-radius: 50%;
-    background: #ffad72;
-}
-
-.ground {
-    position: absolute;
-    right: -10%;
-    bottom: -19%;
-    left: -10%;
-    height: 53%;
-    border-radius: 50% 50% 0 0;
-    background: #5e7e00;
-    transform: rotate(-7deg);
-}
-
-.hero-card {
-    position: absolute;
-    z-index: 1;
-    display: grid;
-    place-items: center;
-    width: 180px;
-    aspect-ratio: 1;
-    border: 3px solid var(--ink);
-    border-radius: 50%;
-    background: #f8f7f2;
-    box-shadow: 8px 9px 0 rgb(23 33 29 / 18%);
-    font-family: Georgia, serif;
-    font-size: 1.55rem;
-    font-style: italic;
-    transform: rotate(-11deg);
-}
-
-.card-one {
-    top: 28%;
-    left: 12%;
-}
-
-.card-two {
-    right: 10%;
-    bottom: 18%;
-    background: var(--accent);
-    transform: rotate(9deg);
-}
-
-.art-message {
-    position: absolute;
-    z-index: 2;
-    right: 29%;
-    bottom: 9%;
-    margin: 0;
-    color: white;
-    font-size: .78rem;
-    font-weight: 700;
-    letter-spacing: .08em;
-    text-transform: uppercase;
-    transform: rotate(-7deg);
 }
 
 .about-page {
@@ -1028,27 +949,6 @@ body {
     border: 0;
 }
 
-/* The Malayalam heading needs more horizontal room than the two-column layout
-   provides on smaller desktop and tablet screens. */
-@media (min-width: 721px) and (max-width: 1100px) {
-    .hero {
-        grid-template-columns: 1fr;
-        gap: 52px;
-        max-width: 760px;
-        min-height: auto;
-    }
-
-    .hero h1 {
-        max-width: 720px;
-    }
-
-    .hero-art {
-        width: min(100%, 520px);
-        min-height: 440px;
-        justify-self: end;
-    }
-}
-
 @media (max-width: 720px) {
     .navbar {
         position: relative;
@@ -1091,23 +991,8 @@ body {
     }
 
     .hero {
-        grid-template-columns: 1fr;
         min-height: auto;
         padding-top: 45px;
-    }
-
-    .hero-art {
-        min-height: 350px;
-        border-radius: 45% 55% 42% 58% / 42% 45% 55% 58%;
-    }
-
-    .hero-card {
-        width: 130px;
-        font-size: 1.16rem;
-    }
-
-    .sun {
-        width: 112px;
     }
 
     .about-page {
