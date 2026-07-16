@@ -125,6 +125,10 @@ body {
     padding: clamp(44px, 7vw, 96px) clamp(20px, 5vw, 72px);
 }
 
+.hero-copy {
+    min-width: 0;
+}
+
 .eyebrow {
     margin: 0 0 22px;
     color: #6a7b0a;
@@ -1020,6 +1024,27 @@ body {
     clip: rect(0, 0, 0, 0);
     white-space: nowrap;
     border: 0;
+}
+
+/* The Malayalam heading needs more horizontal room than the two-column layout
+   provides on smaller desktop and tablet screens. */
+@media (min-width: 721px) and (max-width: 1100px) {
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 52px;
+        max-width: 760px;
+        min-height: auto;
+    }
+
+    .hero h1 {
+        max-width: 720px;
+    }
+
+    .hero-art {
+        width: min(100%, 520px);
+        min-height: 440px;
+        justify-self: end;
+    }
 }
 
 @media (max-width: 720px) {
