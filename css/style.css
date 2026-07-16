@@ -116,9 +116,10 @@ body {
 
 .hero {
     display: grid;
-    grid-template-columns: minmax(0, 1.08fr) minmax(340px, .92fr);
+    /* Changed from 1.08fr .92fr to 1.2fr .8fr */
+    grid-template-columns: minmax(0, 1.2fr) minmax(340px, 0.8fr);
     align-items: center;
-    gap: clamp(42px, 8vw, 120px);
+    gap: clamp(32px, 5vw, 80px); /* Slightly reduced gap to save horizontal space */
     max-width: 1280px;
     min-height: calc(100vh - 98px);
     margin: 0 auto;
@@ -127,6 +128,7 @@ body {
 
 .hero-copy {
     min-width: 0;
+    padding-right: clamp(20px, 6vw, 80px); /* This creates the buffer zone */
 }
 
 .eyebrow {
@@ -139,7 +141,7 @@ body {
 }
 
 .hero h1 {
-    max-width: 760px;
+    max-width: 100%; /* This is the key: it forces the text to wrap before it hits the art */
     margin: 0;
     font-family: Georgia, 'Noto Serif Malayalam', serif;
     font-size: clamp(2.45rem, 5vw, 5.4rem);
