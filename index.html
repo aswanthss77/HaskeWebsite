@@ -1,121 +1,196 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Haske</title>
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
+<!doctype html>
+<html lang="ml">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f4ec" />
+    <title>ഹസ്‌കെ — ഒരുമയുടെ ഇടം</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Malayalam:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
     <header class="site-header">
-        <nav class="navbar" aria-label="Primary navigation">
-            <a class="brand" href="index.html" aria-label="Haske home">HASKE<span>.</span></a>
-
-            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">
-                <span class="sr-only">Toggle navigation menu</span>
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-
-            <ul class="nav-links" id="primary-menu">
-                <li><a class="active" href="index.html" aria-current="page">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="team.html">Team</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-            <a class="nav-cta" href="contact.html">Let’s talk <span aria-hidden="true">→</span></a>
-        </nav>
+      <nav class="navbar" aria-label="പ്രധാന നാവിഗേഷൻ">
+        <a class="brand" href="index.html" aria-label="ഹസ്‌കെ ഹോം"
+          >HASKE<span>.</span></a
+        >
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-menu"
+        >
+          <span class="sr-only">മെനു തുറക്കുക</span><span></span><span></span
+          ><span></span>
+        </button>
+        <ul class="nav-links" id="primary-menu">
+          <li>
+            <a class="active" aria-current="page" href="index.html">ഹോം</a>
+          </li>
+          <li><a href="about.html">ഞങ്ങളെക്കുറിച്ച്</a></li>
+          <li><a href="initiatives.html">പ്രവർത്തനങ്ങൾ</a></li>
+          <li><a href="team.html">ടീം</a></li>
+          <li><a href="contact.html">ബന്ധപ്പെടാം</a></li>
+        </ul>
+        <a class="nav-cta" href="contact.html"
+          >കൂടെ ചേരാം <span aria-hidden="true">↗</span></a
+        >
+      </nav>
     </header>
-
     <main>
-        <section class="hero" aria-labelledby="hero-title">
-            <div class="hero-copy">
-                <p class="eyebrow">A space for belonging</p>
-                <h1 id="hero-title">പാടിയും പറഞ്ഞും നൃത്തം ചെയ്തും <em>കൂട്ടുകൂടലിനെ</em> ഔഷധമാക്കിയവരുടെ ഇടം. <span aria-label="pink heart">💗</span></h1>
-                <p class="hero-description">Where stories are shared, rhythms are found, and every gathering feels like home.</p>
-                <div class="hero-actions">
-                    <a class="primary-button" href="contact.html">Join the circle <span aria-hidden="true">→</span></a>
-                    <a class="text-button" href="about.html">Discover Haske <span aria-hidden="true">↗</span></a>
-                </div>
-            </div>
-
-        </section>
-
-        <section class="home-about" aria-labelledby="who-title">
-            <div class="section-kicker"><span>01</span> Who we are</div>
-            <div>
-                <h2 id="who-title">A collective where young people find their <em>voice, courage,</em> and community.</h2>
-                <p>Haske Foundation brings aspiring students across Kerala together to learn, create, explore, and grow into socially conscious leaders.</p>
-                <a class="text-button" href="about.html">Meet Haske <span aria-hidden="true">↗</span></a>
-            </div>
-        </section>
-
-        <section class="impact-section" aria-labelledby="impact-title">
-            <div class="impact-heading">
-                <p class="eyebrow">Our impact</p>
-                <h2 id="impact-title">Small moments. Lasting change.</h2>
-            </div>
-            <div class="impact-stats">
-                <div><strong>07+</strong><span>years of<br>purposeful work</span></div>
-                <div><strong>∞</strong><span>young minds<br>encouraged</span></div>
-                <div><strong>01</strong><span>shared vision<br>for a better tomorrow</span></div>
-            </div>
-        </section>
-
-        <section class="home-initiatives" aria-labelledby="initiatives-title">
-            <div class="initiatives-top">
-                <div>
-                    <p class="eyebrow">Our initiatives</p>
-                    <h2 id="initiatives-title">Many ways to make a difference.</h2>
-                </div>
-                <p>Each initiative invites people to show up, connect deeply, and move forward together.</p>
-            </div>
-            <div class="initiative-cards">
-                <a class="initiative-card foundation-card" href="about.html"><span>01</span><h3>Haske Foundation</h3><p>Our home for youth, culture, and social change.</p><b aria-hidden="true">↗</b></a>
-                <a class="initiative-card camp-card" href="initiatives.html"><span>02</span><h3>മധുരപ്പാവയ്ക്ക</h3><p>A residential camp for discovery and belonging.</p><b aria-hidden="true">↗</b></a>
-                <a class="initiative-card books-card" href="https://haskebooks.com/"><span>03</span><h3>Haske Books</h3><p>Stories and ideas that open up new worlds.</p><b aria-hidden="true">↗</b></a>
-                <a class="initiative-card umineeru-card" href="initiatives.html"><span>04</span><h3>ഉമിനീര്</h3><p>A spark for meaningful conversations and action.</p><b aria-hidden="true">↗</b></a>
-                <a class="initiative-card nadaka-card" href="initiatives.html"><span>05</span><h3>ഹസ്‌കെ നാടക വേദി</h3><p>A space for theatre, drama practice, and expression.</p><b aria-hidden="true">↗</b></a>
-            </div>
-        </section>
-
-        <section class="events-section" aria-labelledby="events-title">
-            <div class="events-intro">
-                <p class="eyebrow">Upcoming events</p>
-                <h2 id="events-title">Save a little space in your calendar.</h2>
-            </div>
-            <div class="event-empty">
-                <span aria-hidden="true">✦</span>
-                <p>New experiences are on their way.<br>Check back soon for upcoming events.</p>
-            </div>
-        </section>
-
-        <section class="testimonials" aria-labelledby="testimonials-title">
-            <div class="testimonials-heading">
-                <p class="eyebrow">In their words</p>
-                <h2 id="testimonials-title">What stays with us.</h2>
-            </div>
-            <div class="quote-grid">
-                <blockquote>“Haske gave me a place to be myself, speak freely, and discover strengths I did not know I had.”<cite>— A Haske participant</cite></blockquote>
-                <blockquote>“The friendships and lessons from our time together continue to shape the way I see the world.”<cite>— A Madhurapavaykka camper</cite></blockquote>
-            </div>
-        </section>
-
-        <section class="join-section" aria-labelledby="join-title">
-            <p class="eyebrow">Join the movement</p>
-            <h2 id="join-title">Come as you are.<br><em>Leave with more.</em></h2>
-            <p>Whether you have a talent to share, an idea to explore, or a wish to make a difference, there is a place for you here.</p>
-            <a class="primary-button" href="contact.html">Be part of Haske <span aria-hidden="true">→</span></a>
-        </section>
+      <section class="hero home-hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">ഒരുമയുടെ ഇടം · കേരളം</p>
+          <h1 id="hero-title">
+            പാടിയും പറഞ്ഞും നൃത്തം ചെയ്തും
+            <em>കൂട്ടുകൂടലിനെ</em> ഔഷധമാക്കിയവരുടെ ഇടം.
+            <span aria-label="ഹൃദയം">♥</span>
+          </h1>
+          <p class="hero-description">
+            കഥകൾ പങ്കുവെക്കാനും കഴിവുകൾ കണ്ടെത്താനും പരസ്പരം കരുത്താകാനും —
+            എല്ലാവർക്കും ഒരിടം.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="contact.html"
+              >ഹസ്‌കെയിൽ ചേരാം <span>↗</span></a
+            ><a class="text-button" href="about.html"
+              >ഹസ്‌കെയെ അറിയാം <span>↗</span></a
+            >
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="images/hero-togetherness-concept.png" alt="പരസ്പരം ബന്ധിപ്പിക്കുന്ന നിറമുള്ള രൂപങ്ങളും നടുവിലെ ഒരു ചെടിയും ചേർന്ന കൂട്ടായ്മയുടെ ആശയചിത്രം" />
+        </div>
+      </section>
+      <section class="home-about">
+        <div class="section-kicker"><span>01</span> ഞങ്ങൾ ആരാണ്</div>
+        <div>
+          <h2>
+            യുവാക്കൾക്ക് അവരുടെ <em>ശബ്ദവും ധൈര്യവും</em> കണ്ടെത്താൻ ഒരിടം.
+          </h2>
+          <p>
+            കേരളത്തിന്റെ വിവിധ ഭാഗങ്ങളിൽ നിന്നുള്ള വിദ്യാർഥികളെ ഒരുമിപ്പിച്ച്
+            പഠിക്കാനും സൃഷ്ടിക്കാനും വളരാനും വഴിയൊരുക്കുന്ന കൂട്ടായ്മയാണ് ഹസ്‌കെ
+            ഫൗണ്ടേഷൻ.
+          </p>
+          <a class="text-button" href="about.html">ഹസ്‌കെയെ അറിയാം ↗</a>
+        </div>
+      </section>
+      <section class="impact-section">
+        <div class="impact-heading">
+          <p class="eyebrow">ഞങ്ങളുടെ സ്വാധീനം</p>
+          <h2>ചെറിയ നിമിഷങ്ങൾ.<br />നീളുന്ന മാറ്റങ്ങൾ.</h2>
+        </div>
+        <div class="impact-stats">
+          <div>
+            <strong>07+</strong><span>വർഷങ്ങളുടെ<br />പ്രവർത്തനം</span>
+          </div>
+          <div>
+            <strong>∞</strong><span>പ്രോത്സാഹനം നേടിയ<br />യുവമനസ്സുകൾ</span>
+          </div>
+          <div>
+            <strong>01</strong
+            ><span>നാളെയെക്കുറിച്ചുള്ള<br />പങ്കുവെച്ച സ്വപ്നം</span>
+          </div>
+        </div>
+      </section>
+      <section class="home-initiatives">
+        <div class="initiatives-top">
+          <div>
+            <p class="eyebrow">ഞങ്ങളുടെ സംരംഭങ്ങൾ</p>
+            <h2>മാറ്റത്തിനായി<br />പല വഴികൾ.</h2>
+          </div>
+          <p>
+            ഒരുമിക്കാനും ആശയങ്ങൾ പങ്കിടാനും മുന്നോട്ട് നടക്കാനും ഓരോ സംരംഭവും
+            നിങ്ങളെ ക്ഷണിക്കുന്നു.
+          </p>
+        </div>
+        <div class="initiative-cards">
+          <a class="initiative-card foundation-card" href="about.html"
+            ><span>01</span>
+            <h3>ഹസ്‌കെ ഫൗണ്ടേഷൻ</h3>
+            <p>യുവത്വത്തിനും സംസ്കാരത്തിനും സാമൂഹിക മാറ്റത്തിനുമുള്ള ഇടം.</p>
+            <b>↗</b></a
+          ><a class="initiative-card camp-card" href="initiatives.html"
+            ><span>02</span>
+            <h3>മധുരപ്പാവയ്ക്ക</h3>
+            <p>സ്വയം കണ്ടെത്താനും കൂട്ടായ്മ അറിയാനുമുള്ള ക്യാമ്പ്.</p>
+            <b>↗</b></a
+          ><a class="initiative-card books-card" href="https://haskebooks.com/"
+            ><span>03</span>
+            <h3>ഹസ്‌കെ ബുക്സ്</h3>
+            <p>പുതിയ ലോകങ്ങൾ തുറക്കുന്ന കഥകളും ആശയങ്ങളും.</p>
+            <b>↗</b></a
+          ><a class="initiative-card umineeru-card" href="initiatives.html"
+            ><span>04</span>
+            <h3>ഉമിനീര്</h3>
+            <p>അർത്ഥവത്തായ സംഭാഷണങ്ങൾക്കും പ്രവർത്തനങ്ങൾക്കും തുടക്കം.</p>
+            <b>↗</b></a
+          ><a class="initiative-card nadaka-card" href="initiatives.html"
+            ><span>05</span>
+            <h3>ഹസ്‌കെ നാടകവേദി</h3>
+            <p>നാടകത്തിനും ആവിഷ്കാരത്തിനും തുറന്ന വേദി.</p>
+            <b>↗</b></a
+          >
+        </div>
+        <a class="text-button all-link" href="initiatives.html"
+          >എല്ലാ പ്രവർത്തനങ്ങളും കാണാം ↗</a
+        >
+      </section>
+      <section class="events-section">
+        <div class="events-intro">
+          <p class="eyebrow">വരാനിരിക്കുന്ന പരിപാടികൾ</p>
+          <h2>കലണ്ടറിൽ ഒരിടം മാറ്റിവെക്കൂ.</h2>
+        </div>
+        <div class="event-empty">
+          <span>✳</span>
+          <p>പുതിയ അനുഭവങ്ങൾ ഉടൻ വരുന്നു.<br />പരിപാടികൾക്കായി വീണ്ടും വരൂ.</p>
+        </div>
+      </section>
+      <section class="testimonials">
+        <div class="testimonials-heading">
+          <p class="eyebrow">അവർ പറയുന്നു</p>
+          <h2>മനസ്സിൽ തങ്ങുന്നത്.</h2>
+        </div>
+        <div class="quote-grid">
+          <blockquote>
+            “സ്വതന്ത്രമായി സംസാരിക്കാനും എന്നിലെ കഴിവുകൾ തിരിച്ചറിയാനും ഹസ്‌കെ
+            എനിക്ക് ഒരിടം നൽകി.”<cite>— ഹസ്‌കെ അംഗം</cite>
+          </blockquote>
+          <blockquote>
+            “ഒരുമിച്ചുള്ള ദിവസങ്ങളിലെ സൗഹൃദവും പാഠങ്ങളും ഇന്നും ലോകത്തെ കാണുന്ന
+            എന്റെ കാഴ്ചപ്പാടിനെ സ്വാധീനിക്കുന്നു.”<cite
+              >— മധുരപ്പാവയ്ക്ക ക്യാമ്പ് അംഗം</cite
+            >
+          </blockquote>
+        </div>
+      </section>
+      <section class="join-section">
+        <p class="eyebrow">ഒരുമയുടെ ഭാഗമാകൂ</p>
+        <h2>നിങ്ങളായി വരൂ.<br /><em>കൂടുതലായി മടങ്ങൂ.</em></h2>
+        <p>
+          പങ്കുവെക്കാൻ ഒരു കഴിവോ, പര്യവേക്ഷണം ചെയ്യാൻ ഒരാശയമോ, മാറ്റത്തിനുള്ള
+          ആഗ്രഹമോ — നിങ്ങൾക്കായി ഇവിടെ ഒരിടമുണ്ട്.
+        </p>
+        <a class="primary-button" href="contact.html">ഞങ്ങളോടൊപ്പം ചേരൂ ↗</a>
+      </section>
     </main>
-
     <footer class="site-footer">
-        <a class="brand" href="index.html">HASKE<span>.</span></a>
-        <p>Growing together, with purpose.</p>
-        <div><a href="about.html">About</a><a href="contact.html">Contact</a><a href="#">Instagram</a></div>
+      <a class="brand" href="index.html">HASKE<span>.</span></a>
+      <p>ഒരുമിച്ച്, ലക്ഷ്യബോധത്തോടെ വളരാം.</p>
+      <div>
+        <a href="about.html">ഞങ്ങളെക്കുറിച്ച്</a
+        ><a href="contact.html">ബന്ധപ്പെടാം</a
+        ><a href="https://www.instagram.com/haske_foundation/"
+          >ഇൻസ്റ്റാഗ്രാം ↗</a
+        >
+      </div>
     </footer>
-
     <script src="js/script.js"></script>
-</body>
+  </body>
 </html>
